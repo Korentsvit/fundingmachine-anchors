@@ -1,0 +1,266 @@
+{
+  "contract": "sha256-manifest/v0",
+  "repository": "Korentsvit/fundingmachine-capture",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "1a88e8f542b0e940ed7d3007cc1c2df0eaef814de73426fdebf3eb2a6a9782d4",
+      "bytes": 135
+    },
+    {
+      "path": "conformance/ledger/PIN.json",
+      "sha256": "40a6d241654563c70fb8cd8cae0f1bdcf6d09ab1d3f6202a96b822ba4f54fdd9",
+      "bytes": 10657
+    },
+    {
+      "path": "docs/DECISIONS_LOG.md",
+      "sha256": "66bc0aa40be6f3484e1e1f1b252b1fa579521e2745b8b2d9880e8a1655b33ccd",
+      "bytes": 31910
+    },
+    {
+      "path": "docs/FIDELITY.md",
+      "sha256": "042a00c930871ebc317767e05aa017c9655f2b19f847e25920b5bd4246c15676",
+      "bytes": 35898
+    },
+    {
+      "path": "docs/TRANSPORT.md",
+      "sha256": "550e684c7e687215e375f62ea4aaebd48420dde78fca0a0aec236ac5ed1917d9",
+      "bytes": 19015
+    },
+    {
+      "path": "docs/decisions.d/2026-10-19-gate-description.md",
+      "sha256": "eb2101856f6ddd03c0de6c7591cfa867f58d5e922e04d18da66895211aa283c5",
+      "bytes": 462
+    },
+    {
+      "path": "docs/decisions.d/2026-10-20-capture-scoreboard.md",
+      "sha256": "ed17aa1a778ffd96f89a4cad1dee35a815eee4bead1ee01d7b1c8dd5f7e513d5",
+      "bytes": 1061
+    },
+    {
+      "path": "docs/decisions.d/2026-10-20-capture-word-path.md",
+      "sha256": "96745aa2e48ac543803cbd1d8a4e4c28df05457821fbd8534091dfdb05872ae3",
+      "bytes": 904
+    },
+    {
+      "path": "docs/decisions.d/2026-10-20-capture-word-run-and-pilot.md",
+      "sha256": "7e22c51685fe03d5085c1098471f047e9aafe60e206c9b5a11e91d1e82360e78",
+      "bytes": 997
+    },
+    {
+      "path": "docs/decisions.d/2026-10-20-gate-tag-releases.md",
+      "sha256": "d6ac2c20ddd0464148fb19274f2a23c869b65c6084961f1b0bd6aa443dcbffc1",
+      "bytes": 504
+    },
+    {
+      "path": "docs/decisions.d/2026-10-22-capture-scoreboard-manifest.md",
+      "sha256": "51b91f44a0646c2c46bf643bc1255ad8536add6851b0af0f7310493989863565",
+      "bytes": 888
+    },
+    {
+      "path": "docs/decisions.d/2026-10-30-capture-owner-answers.md",
+      "sha256": "149f643f3a57f89dc85fecc36d5b8c50cbeea23ff32eb5a923d5b1fa7fef3b41",
+      "bytes": 1610
+    },
+    {
+      "path": "docs/decisions.d/2026-10-31-capture-legal-ruling-12.md",
+      "sha256": "ea09ed99b38e7c8efebaaea36cd0b513cc7ee26c035afcef3e77501704d462df",
+      "bytes": 1679
+    },
+    {
+      "path": "docs/decisions.d/2026-11-01-capture-legal-published.md",
+      "sha256": "a41bbc7aa20671954aa2dce3c3d186411bef097da8de0a457a9c346a47c592ea",
+      "bytes": 1852
+    },
+    {
+      "path": "docs/decisions.d/2026-11-08-capture-core-api-route.md",
+      "sha256": "07bfa003591746ec432c3ae4b0726710d090c87cc6ddd60dea8704cf5346b568",
+      "bytes": 801
+    },
+    {
+      "path": "docs/decisions.d/2026-11-08-capture-install-bundle.md",
+      "sha256": "680447a75fa65e908b4376ef78729e6992ed13753958324e5c8816c3c122d6e1",
+      "bytes": 789
+    },
+    {
+      "path": "docs/decisions.d/2026-11-08-capture-one-door.md",
+      "sha256": "e7968d30a4ac8a32d27e061edfe60da9fe7098667bcbc1d18c67dedebcf09919",
+      "bytes": 1849
+    },
+    {
+      "path": "docs/decisions.d/2026-11-08-capture-public-release.md",
+      "sha256": "e617e5e231e92ed20a2ace89fadc48feab5f86a5716b0cb467fda2e9d0f33f8c",
+      "bytes": 1418
+    },
+    {
+      "path": "docs/decisions.d/2026-11-09-capture-workspace-gdocs.md",
+      "sha256": "a24b94dc965168b46b2819d99c68078382a2fa06e6cf1428964255ce3b7b2ce6",
+      "bytes": 1366
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-answers.md",
+      "sha256": "e5d327a3f24570405941b779878b0f42d38eb799fef63471c197015e650e1f42",
+      "bytes": 359
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-call-edition.md",
+      "sha256": "8fdd936211d470bf8b4d9e017f47dc933002006129c58a9fa29c02342774f8ae",
+      "bytes": 381
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-calls.md",
+      "sha256": "14d4e6ddae3e9fe4338945fb2eedf936e673916d04ebcc9d2a7d3877d9197513",
+      "bytes": 404
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-change-reasons.md",
+      "sha256": "5480864e24a1f9950dc253b604dfb0c06059dafa69cd1fec7a28b59c72aa0aaf",
+      "bytes": 794
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-draft-facts.md",
+      "sha256": "e4d41aa5baa4cd281e180418232f3eb00fc88594ebdd1d18d69dfea5fd604262",
+      "bytes": 590
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-draft-handover.md",
+      "sha256": "bcd1feedd0c5bb4fc588d86b15459248c56030b9096a4e6aa968385254112e4f",
+      "bytes": 589
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-earlier-text.md",
+      "sha256": "bed966bedf9097361601ec739a4a0172000b494e15c29c25606c3d62813f1163",
+      "bytes": 280
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-last-look.md",
+      "sha256": "2b259c4e600af70c3b6eb39f7d50a94a810110cf68860dc8ab695996d3f55530",
+      "bytes": 415
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-panes-tenant.md",
+      "sha256": "8cc9c9189a577de90da38334e05185cbd9d7ef5f7a3eef1b2e20eeb61b49a3c1",
+      "bytes": 264
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-privacy-frankfurt.md",
+      "sha256": "0aa5629adf8efd080514a2b60384dc6f050b88ed662ab9dca3e99b40dec8d73a",
+      "bytes": 372
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-returned-word-file.md",
+      "sha256": "9b5fc455307bd5d924064282d792c32b6ddbd9f3405d3087d6e544c300d31113",
+      "bytes": 427
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-revoked-key.md",
+      "sha256": "cd0910e8d579a4b001d66deee744a08b4757647a2c27e154550a2da2c34f9027",
+      "bytes": 437
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-sign-in.md",
+      "sha256": "d377389d1c9c8c9cfa069f6d78b6c872cf542a790561599ed7d3c5a728a81b6c",
+      "bytes": 557
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-statement.md",
+      "sha256": "b75f193be26c53743a93cbddd14fe15f18c917e43986040393c46d6ba6db0a68",
+      "bytes": 1075
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-to-the-funder.md",
+      "sha256": "ffb6ad6b659b7fbba8e62cf6cfb36f9e1d5f18fa26557a7ea33b93775ed7c430",
+      "bytes": 541
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-two-editions.md",
+      "sha256": "43d60ab84f3ffab08b58285f8da1a5fdc3228388782f68e63a00b07191dcbb25",
+      "bytes": 294
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-versions.md",
+      "sha256": "ac77412333fd6fc0c04487019bdb8a0c3bac1c6bb1a24986f25bb53cef9346b8",
+      "bytes": 366
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-capture-writing-room.md",
+      "sha256": "bf3837fb0bd241ff5592aa4948237d9e5864483eddcce68600e664fe17274751",
+      "bytes": 1361
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-changed-form.md",
+      "sha256": "ea69fe11aa3edfff548672c39e5be9ee1ebafad384344e197d4bf061f52c21ee",
+      "bytes": 360
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-draft-form.md",
+      "sha256": "79c000a9cec684be6011c5a7c417950c3342eb0ca4b141dc0bd3ef89b18aff31",
+      "bytes": 264
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-page-estimate.md",
+      "sha256": "e59fd6edd864087b0f29d11118bef44d60cb58742b06e3d13ec92015c1693935",
+      "bytes": 377
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-page-formats.md",
+      "sha256": "708008a7c837d0afd9269a07f81d0376d932bc44eb3c1743638f6c9f4c1f29d6",
+      "bytes": 485
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-privacy-writing-room.md",
+      "sha256": "b277732248dddea1685e050999b1421bde4e66a5cd8e578dbadf75d4b29d496e",
+      "bytes": 199
+    },
+    {
+      "path": "docs/decisions.d/2026-12-25-written-record-view.md",
+      "sha256": "b403f3df82bfd4e3c8995f7d897176f4d559b277cbc4cb494b69dce299326d07",
+      "bytes": 375
+    },
+    {
+      "path": "docs/decisions.d/2026-12-26-writing-room-tables.md",
+      "sha256": "434aeca59072315211d2ba15870237aa227e15d6f746bbafad37194b4669eaec",
+      "bytes": 822
+    },
+    {
+      "path": "docs/decisions.d/README.md",
+      "sha256": "66afda3b30733ebc78ca7c66bc0056fa9c420729962691b96819eea1cc1f07dd",
+      "bytes": 485
+    },
+    {
+      "path": "docs/decisions/2026-10-31-counsel.md",
+      "sha256": "a93d82a4fb94b0fd4d15f6d5b49c0a4a1e238c321e5786f0ee6a59bb699be13e",
+      "bytes": 5285
+    },
+    {
+      "path": "docs/legal/PRIVACY_NOTICE.md",
+      "sha256": "173d6f369f64d7fcdcccd7e9ce5a78ff0277e17836a72a89d026935ffa2682e0",
+      "bytes": 19084
+    },
+    {
+      "path": "docs/legal/TERMS_OF_SERVICE.md",
+      "sha256": "b9abf27eccbb154f9b7e68a16a04fedd45a80f21b083c02781d4652107ca33c8",
+      "bytes": 9641
+    },
+    {
+      "path": "packages/word/manifest/manifest.template.xml",
+      "sha256": "b75d2439eca94e0c679d10b3ce9eff018ff1ce4ca05a4c7ef2ecd8f703d1709a",
+      "bytes": 4431
+    },
+    {
+      "path": "packages/word/manifest/manifest.xml",
+      "sha256": "b72aad916b7ded0370420588068c344f453e2ac55aaf4ad21a853a403cb1f456",
+      "bytes": 4771
+    },
+    {
+      "path": "scoreboard/releases/NOTICE.md",
+      "sha256": "5c054d5c46c8535c9419aba21fe05e95d1b2a5442148fcc683a58548681e3910",
+      "bytes": 1551
+    },
+    {
+      "path": "scoreboard/scoreboard.json",
+      "sha256": "f91d458886d94569ad130b7d7a6d8c03f25303e786f71c8608b92528ba52b594",
+      "bytes": 9347
+    }
+  ]
+}
